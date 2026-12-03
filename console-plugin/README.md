@@ -2,7 +2,7 @@
 
 OpenShift Console dynamic plugin which shows nodes that are in maintenance by the Node Maintenance Operator.
 
-It requires OpenShift 4.19+ (PatternFly 6). It contributes a `console.node/status` extension, so nodes with an active `NodeMaintenance`
+It requires OpenShift 4.23+ or 5.0+ (console plugin SDK 4.23, React 18, PatternFly 6). It contributes a `console.node/status` extension, so nodes with an active `NodeMaintenance`
 show an additional **In Maintenance** status, next to **Scheduling disabled**, under **Compute → Nodes** and
 on the Node details page. The status popover shows the `NodeMaintenance`, its reason, phase and drain progress.
 

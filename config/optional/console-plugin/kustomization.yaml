@@ -17,4 +17,4 @@ resources:
 images:
 - name: console-plugin
   newName: quay.io/medik8s/node-maintenance-console
-  newTag: v5.8.0
+  newTag: v99.9.9
